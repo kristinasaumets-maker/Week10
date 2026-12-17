@@ -26,9 +26,8 @@ villain_health = 100
 
 print(f"{hero} ({hero_weapon}) vs {villain} ({villain_weapon})")
 
-# TODO 4: the loop must continue while BOTH characters have health above 0
 #   while a > 0 and b > 0:
-while ...:
+while hero_health > 0 and villain_health > 0:
     damage = calculate_attack(hero_weapon)
     villain_health -= damage
     print(f"{hero} hits with {hero_weapon} for {damage}. {villain} health: {villain_health}")

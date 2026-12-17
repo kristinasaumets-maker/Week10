@@ -1,8 +1,7 @@
-import random
-
-
 def load_list(filename):
-        cleaned = []
+    with open(filename, "r", encoding="utf-8") as file:
+        lines = file.readlines()
+    cleaned = []
     for line in lines:
         cleaned.append(line.strip())
     return cleaned

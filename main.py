@@ -1,3 +1,5 @@
+import random
+
 def load_list(filename):
     with open(filename, "r", encoding="utf-8") as file:
         lines = file.readlines()

@@ -26,22 +26,19 @@ villain_health = 100
 
 print(f"{hero} ({hero_weapon}) vs {villain} ({villain_weapon})")
 
-#   while a > 0 and b > 0:
 while hero_health > 0 and villain_health > 0:
     damage = calculate_attack(hero_weapon)
     villain_health -= damage
     print(f"{hero} hits with {hero_weapon} for {damage}. {villain} health: {villain_health}")
 
-    # TODO 5: if the villain's health is 0 or less, stop the loop
-    #   if a <= 0:
-    #       break
+    if villain_health <= 0:
+        break
 
     damage = calculate_attack(villain_weapon)
     hero_health -= damage
     print(f"{villain} hits with {villain_weapon} for {damage}. {hero} health: {hero_health}")
 
-# TODO 6: announce the winner
-#   if a > 0:
-#       print("A won!")
-#   else:
-#       print("B won!")
+if hero_health > 0:
+    print(f"{hero} wins!")
+else:
+    print(f"{villain} wins!")

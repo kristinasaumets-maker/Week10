@@ -9,8 +9,8 @@ def load_list(filename):
     return cleaned
 
 def calculate_attack(weapon):
-    #   def word_points(word):
-    #       return 5 + len(word)
+    #   def word_points(weapon):
+    #       return 5 + len(weapon)
 
 
 heroes = load_list("heroes.txt")

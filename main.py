@@ -19,10 +19,7 @@ weapons = load_list("weapons.txt")
 hero = random.choice(heroes)
 villain = random.choice(villains)
 
-# TODO 3: choose TWO DIFFERENT weapons
-#   first, second = random.sample(colors, 2)
-hero_weapon = ...
-villain_weapon = ...
+hero_weapon, villain_weapon = random.sample(weapons = ...)
 
 hero_health = 100
 villain_health = 100

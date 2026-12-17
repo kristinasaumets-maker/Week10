@@ -19,7 +19,7 @@ weapons = load_list("weapons.txt")
 hero = random.choice(heroes)
 villain = random.choice(villains)
 
-hero_weapon, villain_weapon = random.sample(weapons = ...)
+hero_weapon, villain_weapon = random.sample(weapons, 2)
 
 hero_health = 100
 villain_health = 100
